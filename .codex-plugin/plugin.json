@@ -1,0 +1,30 @@
+{
+  "name": "analyst-gym",
+  "version": "0.1.0",
+  "description": "Practice analytics judgment drills from your assistant. Connects to your Analyst Gym account.",
+  "author": {
+    "name": "Data With Drew LLC"
+  },
+  "homepage": "https://analystgym.com",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.codex-mcp.json",
+  "interface": {
+    "displayName": "Analyst Gym",
+    "shortDescription": "Analytics judgment drills",
+    "longDescription": "Practice analytics judgment drills from the assistant you already work in. Connects to your own Analyst Gym account.",
+    "developerName": "Analyst Gym",
+    "category": "Education",
+    "capabilities": [],
+    "websiteURL": "https://analystgym.com",
+    "supportURL": "https://analystgym.com/support",
+    "privacyPolicyURL": "https://analystgym.com/privacy",
+    "termsOfServiceURL": "https://analystgym.com/terms",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "Give me today's drill"
+    ],
+    "brandColor": "#FFE45C"
+  }
+}

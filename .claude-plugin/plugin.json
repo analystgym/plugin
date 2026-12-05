@@ -1,0 +1,9 @@
+{
+  "name": "analyst-gym",
+  "description": "Practice analytics judgment drills from your assistant. Connects to your Analyst Gym account.",
+  "author": {
+    "name": "Data With Drew LLC",
+    "url": "https://analystgym.com"
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "analyst-gym",
+  "owner": {
+    "name": "Data With Drew LLC"
+  },
+  "plugins": [
+    {
+      "name": "analyst-gym",
+      "source": "./",
+      "description": "Practice analytics judgment drills from your assistant. Connects to your Analyst Gym account."
+    }
+  ]
+}
