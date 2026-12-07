@@ -9,7 +9,7 @@ drills from the assistant you already work in. You need a free account at https:
   when you connect.
 - Two skills: `get-started` (how to ask for drills, and how to turn the optional features on or
   off) and `suggest-a-drill` (the rules for the optional drill offers).
-- For Claude Code only: one SessionStart hook, `hooks/daily-offer.sh`, a plain shell script.
+- Nothing that runs on your computer: no scripts and no programs.
 
 ## What it sends and fetches
 
@@ -17,9 +17,6 @@ drills from the assistant you already work in. You need a free account at https:
   too, and are scored on the server.
 - If you turn suggestions on, the assistant may send the slug of one skill name (for example
   `stress-testing-your-findings`) to pick a drill. It never sends your work, files or prompts.
-- The hook makes no network call. It writes today's date to one file in the plugin's data
-  directory so it speaks at most once a day, and it prints one line of instructions that does
-  nothing unless you turned the daily offer on.
 - Suggestions and the daily offer are both off until you turn them on, and you can turn them off
   by asking the assistant to stop suggesting.
 - Nothing is fetched at install time beyond this repository.
