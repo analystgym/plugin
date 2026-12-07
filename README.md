@@ -17,8 +17,8 @@ drills from the assistant you already work in. You need a free account at https:
   too, and are scored on the server.
 - If you turn suggestions on, the assistant may send the slug of one skill name (for example
   `stress-testing-your-findings`) to pick a drill. It never sends your work, files or prompts.
-- Suggestions and the daily offer are both off until you turn them on, and you can turn them off
-  by asking the assistant to stop suggesting.
+- Suggestions are off until you turn them on, and you can turn them off by asking the assistant
+  to stop suggesting.
 - Nothing is fetched at install time beyond this repository.
 
 ## Install

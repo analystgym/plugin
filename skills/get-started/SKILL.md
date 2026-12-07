@@ -28,14 +28,11 @@ Other apps get the drill as text. The tool result says what to show and how to p
 
 Either way, never answer, hint or choose for the member.
 
-## Suggestions and the daily offer
+## Suggestions
 
-Both are off unless the member turns them on.
+Suggestions are off unless the member turns them on. When they are on, after you finish a piece of work for the member, you may offer one drill on the skill that work used. The `suggest-a-drill` skill says when and how.
 
-- **Suggestions.** After you finish a piece of work for the member, you may offer one drill on the skill that work used. The `suggest-a-drill` skill says when and how.
-- **The daily offer, in Claude Code.** Once a day, after the member's first request of the session, you may offer today's drill if it is not done.
-
-To turn either one on or off, call `analyst_gym_preferences` with `suggestions` or `dailyOffer` set to true or false. With no input, it says whether each is on. "Stop suggesting" means `suggestions: false`. Turning one on takes effect from the member's next conversation.
+To turn them on or off, call `analyst_gym_preferences` with `suggestions` set to true or false. With no input, it says whether they are on. "Stop suggesting" means `suggestions: false`. Turning them on takes effect from the member's next conversation.
 
 ## What reaches Analyst Gym
 
